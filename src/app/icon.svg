@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="skilloraGrad" x1="16" y1="18" x2="112" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B7BEA"/>
+      <stop offset="52%" stop-color="#B984E3"/>
+      <stop offset="100%" stop-color="#F28AB2"/>
+    </linearGradient>
+    <linearGradient id="skilloraStar" x1="40" y1="8" x2="90" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A8CF5"/>
+      <stop offset="100%" stop-color="#F590B3"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded tile for crisp favicon visibility -->
+  <rect width="128" height="128" rx="30" fill="#FFFFFF"/>
+  <!-- Star top behind rising figure -->
+  <path
+    d="M64 14L72.6 31.4L91.8 34.2L77.9 47.8L81.2 66.9L64 57.9L46.8 66.9L50.1 47.8L36.2 34.2L55.4 31.4L64 14Z"
+    fill="url(#skilloraStar)"
+  />
+  <!-- Open book left page -->
+  <path
+    d="M22 44C36 42 50 47 61 57V102C49 93 36 90 22 92V44Z"
+    fill="url(#skilloraGrad)"
+  />
+  <!-- Open book right page -->
+  <path
+    d="M106 44C92 42 78 47 67 57V102C79 93 92 90 106 92V44Z"
+    fill="url(#skilloraGrad)"
+  />
+  <!-- Book spine base ribbon -->
+  <path
+    d="M16 54V96C34 92 50 96 64 108C78 96 94 92 112 96V54H106V91C92 88 78 91 64 101C50 91 36 88 22 91V54H16Z"
+    fill="url(#skilloraGrad)"
+  />
+  <!-- White cutout outline for rising joyful person -->
+  <circle cx="64" cy="48" r="9.5" fill="#FFFFFF"/>
+  <circle cx="64" cy="48" r="6.2" fill="url(#skilloraGrad)"/>
+  <path
+    d="M64 60C57 60 51 56 44 52C39 49 36 55 41 59C46 63 53 66 56 70C53 76 47 83 41 87C38 89 41 94 46 92C56 88 64 78 72 64C76 57 81 49 85 45C88 42 84 37 80 41C75 46 70 55 64 60Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M64 62C58 62 52 58 46 54.5C43 52.8 41.2 55.6 43.8 57.7C49.5 62.2 56.5 65.8 59.3 69.5C56.2 76.2 50.2 84 44.5 88.2C42.8 89.4 44.2 91.5 46.8 90.2C56 85.8 63 76 70 64C74 57 79 49.5 82.5 45.8C84.2 44 82.2 41.8 80.2 43.8C75.5 48.5 70 57.2 64 62Z"
+    fill="url(#skilloraGrad)"
+  />
+</svg>

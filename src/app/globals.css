@@ -1,0 +1,276 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* SKILLORA Pastel Lavender & Pink Brand Palette (harmonized with cards & new logo) */
+  --color-primary: #7E6AE0;
+  --color-primary-hover: #6A54D1;
+  --color-deep-purple: #321652;
+  --color-lavender: #A799EB;
+  --color-soft-purple: #EFEAF9;
+  --color-pink: #EC89B0;
+  --color-pink-soft: #FDECF3;
+  --color-surface: #FFFFFF;
+  --color-background: #F3EFFA;
+  --color-foreground: #2E1A4D;
+  --color-muted-foreground: #6C5D85;
+  --color-border: #E2DAF4;
+  --color-success: #2FA884;
+  --color-success-soft: #E8F7F2;
+  --color-warning: #E5A13B;
+  --color-warning-soft: #FFF6E6;
+  --color-danger: #DC5473;
+  --color-danger-soft: #FDECF0;
+
+  /* Typography */
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+
+  /* Shadows */
+  --shadow-soft: 0 6px 24px -6px rgba(90, 66, 152, 0.08), 0 2px 6px -2px rgba(90, 66, 152, 0.04);
+  --shadow-card: 0 12px 32px -10px rgba(90, 66, 152, 0.10), 0 2px 8px -2px rgba(90, 66, 152, 0.04);
+  --shadow-glow: 0 12px 32px -8px rgba(126, 106, 224, 0.34);
+}
+
+:root {
+  color-scheme: light;
+  --font-inter: "Inter Variable";
+  --font-plus-jakarta-sans: "Plus Jakarta Sans Variable";
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F3EFFA;
+  background-image:
+    radial-gradient(at 8% 6%, rgba(167, 153, 235, 0.22) 0px, transparent 44%),
+    radial-gradient(at 92% 10%, rgba(242, 138, 178, 0.18) 0px, transparent 42%),
+    radial-gradient(at 50% 95%, rgba(226, 218, 244, 0.45) 0px, transparent 50%);
+  color: #2E1A4D;
+  font-family: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFEAF9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC3EE;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A799EB;
+}
+
+/* Utility classes for SKILLORA pastel aesthetic */
+.skillora-card {
+  background: #FFFFFF;
+  border: 1px solid #E2DAF4;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 26px -10px rgba(90, 66, 152, 0.09), 0 2px 6px -2px rgba(90, 66, 152, 0.04);
+}
+
+.skillora-gradient {
+  background: linear-gradient(125deg, #7E6AE0 0%, #9E7DE3 52%, #EC89B0 100%);
+}
+
+.skillora-bar-gradient {
+  background: linear-gradient(90deg, #8B7BEA 0%, #B984E3 55%, #F28AB2 100%);
+}
+
+.skillora-surprise-card {
+  background: linear-gradient(180deg, #FFF9F0 0%, #FFF4E6 100%);
+  border: 1.5px solid #F2B5AE;
+}
+
+.skillora-surprise-header {
+  background: linear-gradient(90deg, #EC839C 0%, #F4A592 100%);
+}
+
+.skillora-soft-gradient {
+  background: linear-gradient(180deg, #EFEAF9 0%, #F6F3FC 100%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Editorial & scroll-choreography utilities (strictly using SKILLORA pastel palette) */
+.skillora-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7E6AE0;
+}
+
+.skillora-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #7E6AE0 0%, #EC89B0 100%);
+  flex-shrink: 0;
+}
+
+.skillora-hot-text {
+  background: linear-gradient(110deg, #7E6AE0 0%, #B984E3 48%, #EC89B0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.skillora-glass {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(226, 218, 244, 0.9);
+  box-shadow: 0 12px 32px -12px rgba(90, 66, 152, 0.14);
+}
+
+.skillora-ambient-bloom {
+  background: radial-gradient(
+    closest-side,
+    rgba(167, 153, 235, 0.34),
+    rgba(236, 137, 176, 0.18) 52%,
+    transparent 100%
+  );
+}
+
+.skillora-link-underline {
+  text-decoration: underline;
+  text-decoration-color: rgba(126, 106, 224, 0.38);
+  text-underline-offset: 5px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.skillora-link-underline:hover {
+  color: #7E6AE0;
+  text-decoration-color: #7E6AE0;
+}
+
+.skillora-editorial-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skillora-editorial-list > li {
+  border-bottom: 1px solid #E2DAF4;
+  transition: padding-left 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+}
+
+.skillora-editorial-list > li:first-child {
+  border-top: 1px solid #E2DAF4;
+}
+
+.skillora-editorial-list > li:hover {
+  padding-left: 0.5rem;
+  background-color: rgba(239, 234, 249, 0.45);
+}
+
+.skillora-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.skillora-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.28) 48%,
+    transparent 76%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.group:hover .skillora-sheen::after,
+.skillora-sheen:hover::after {
+  transform: translateX(120%);
+}
+
+.skillora-no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.skillora-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes skillora-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes skillora-halo-pulse {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.04);
+  }
+}
+
+.skillora-float {
+  animation: skillora-float 4.5s ease-in-out infinite;
+}
+
+.skillora-halo-pulse {
+  animation: skillora-halo-pulse 6s ease-in-out infinite;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
